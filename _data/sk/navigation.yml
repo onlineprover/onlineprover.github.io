@@ -1,4 +1,6 @@
 main:
+  - title: "Novinky"
+    url: /news/
   - title: "Nástroj"
     url: /tool/
   - title: "Stretnutia"

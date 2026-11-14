@@ -1,13 +1,9 @@
-{% for lang in site.languages %}
-    {% assign lang_name = site.data[lang].l10n.lang_name %}
-    {% if lang == site.active_lang %}
-{{ lang_name }}
-    {% else %}
-        {% if lang == site.default_lang %}
-<b><a href=" {{ page.url }}">{{ lang_name }}</a></b>
-        {% else %}
-<b><a href="/{{ lang }}{{ page.url }}">{{ lang_name }}</a></b>
-        {% endif %}
-    {% endif %}
-{% endfor %}
-
+{% comment %}Single-quoted hrefs prevent Polyglot 1.5 from localizing language-switch links.{% endcomment %}
+<span class="language-toggle" role="group" aria-label="{% if site.active_lang == 'sk' %}Jazyk stránky{% else %}Site language{% endif %}">
+  {% assign language_order = 'sk,en' | split: ',' %}
+  {% for lang in language_order %}
+    {% capture language_url %}{{ site.baseurl }}{% unless lang == site.default_lang %}/{{ lang }}{% endunless %}{{ page.url }}{% endcapture %}
+    <a class="language-toggle__option{% if lang == site.active_lang %} is-active{% endif %}" href='{{ language_url }}' lang="{{ lang }}" hreflang="{{ lang }}" aria-label="{% if lang == 'sk' %}Slovenčina{% else %}English{% endif %}"{% if lang == site.active_lang %} aria-current="true"{% endif %}>{{ lang | upcase }}</a>
+    {% unless forloop.last %}<span class="language-toggle__separator" aria-hidden="true">/</span>{% endunless %}
+  {% endfor %}
+</span>

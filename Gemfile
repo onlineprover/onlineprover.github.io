@@ -36,6 +36,9 @@ gem "http_parser.rb", "~> 0.6.0", :platforms => [:jruby]
 
 gem "webrick", "~> 1.8"
 
+# Jekyll 3.9's logger requires the API used before Logger 1.6.
+gem "logger", "~> 1.5.3"
+
 
 group :jekyll_plugins do
    gem "jekyll-polyglot"

@@ -10,7 +10,6 @@ lang: sk
     <img src="/images/EEA-and-Norway_grants.png"/>
     <br>
     <br>
-    Spoločným úsilím k zelenej, konkurencieschopnej a inkluzívnej Európe
 
   [Granty EHP a Nórska](https://www.eeagrants.sk/)
 

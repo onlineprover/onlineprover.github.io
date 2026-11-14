@@ -8,7 +8,6 @@ The **Modern Approaches and Tools for Teaching Classes at the University Level i
 <img src="/images/EEA-and-Norway_grants.png"/>
     <br>
 
-Working together for a green, competitive and inclusive Europe
 
 [EEA and Norway Grants](https://www.eeagrants.sk/en/)
 

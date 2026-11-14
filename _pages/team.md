@@ -158,71 +158,15 @@ permalink: /team/
   </tr>
     <tr>
     <td class="tg-oe15">
-        <img src="/images/team/eric.jpeg" width="160"/>
-    </td>
-    <td class="tg-oe15">
-        <body>
-        <a href="https://www.mn.uio.no/ifi/english/people/aca/ericbj/"><b>Eric Bartley Jul</b></a>
-        <p style="line-height: 1;">
-        Professor
-        <br>    
-        Department of Informatics
-        <br>
-        Faculty of Mathematics and Natural Sciences
-        <br>
-        University of Oslo
-        <br>   
-        Ole-Johan Dahls Building
-        <br>        
-        Gaustadalleén 23B
-        <br>    
-        0373 Oslo
-        <br>    
-        Norway
-        <br>
-        <a href="mailto:ericbj@ifi.uio.no">Email: ericbj@ifi.uio.no</a>
-        </p>
-        </body>
-    </td>
-  </tr>
-    <tr>
-    <td class="tg-oe15">
-        <img src="/images/team/novitzka.jpeg" width="130"/>
-    </td>
-    <td class="tg-oe15">
-        <body>
-        <a href="https://kpi.fei.tuke.sk/en/person/valerie-novitzka"><b>Valerie Novitzká</b></a>
-        <p style="line-height: 1;">
-        Professor
-        <br>    
-        Department of Computers and Informatics
-        <br>
-        Faculty of Electrical Engineering and Informatics
-        <br>
-        Technical University of Košice
-        <br>   
-        Letná 9
-        <br>    
-        042 00 Košice
-        <br>    
-        Slovak Republic
-        <br>
-        <a href="mailto:valerie.novitzka@tuke.sk">Email: valerie.novitzka@tuke.sk</a>
-        </p>
-        </body>
-    </td>
-  </tr>
-    <tr>
-    <td class="tg-oe15">
         <img src="/images/team/user.gif" width="160"/>
     </td>
     <td class="tg-oe15">
         <body>
         <a href="https://kpi.fei.tuke.sk/en/user/11125"><b>Samuel Novotný</b></a>
         <p style="line-height: 1;">
-        PhD Student
+        Researcher
         <br>    
-        Department of Computers and Informatics
+        Computer Centre
         <br>
         Faculty of Electrical Engineering and Informatics
         <br>
@@ -239,59 +183,29 @@ permalink: /team/
         </body>
     </td>
   </tr>
-      <tr>
+  <tr>
     <td class="tg-oe15">
-        <img src="/images/team/user.gif" width="160"/>
+        <img src="/images/team/lars-tveito.jpg" alt="Lars Tveito" width="160"/>
     </td>
     <td class="tg-oe15">
         <body>
-        <a href="https://kpi.fei.tuke.sk/en/person/william-steingartner"><b>William Steingartner</b></a>
+        <a href="https://www.mn.uio.no/ifi/english/people/aca/larstvei/"><b>Lars Tveito</b></a>
         <p style="line-height: 1;">
-        Associate Professor
-        <br>    
-        Department of Computers and Informatics
+        Lecturer
         <br>
-        Faculty of Electrical Engineering and Informatics
-        <br>
-        Technical University of Košice
-        <br>   
-        Letná 9
-        <br>    
-        042 00 Košice
-        <br>    
-        Slovak Republic
-        <br>
-        <a href="mailto:william.steingartner@tuke.sk">Email: william.steingartner@tuke.sk</a>
-        </p>
-        </body>
-    </td>
-  </tr>
-      <tr>
-    <td class="tg-oe15">
-        <img src="/images/team/lars.jpeg" width="160"/>
-    </td>
-    <td class="tg-oe15">
-        <body>
-        <a href="https://www.mn.uio.no
-/ifi/english/?vrtx=person-view&uid=larsvad"><b>Lars Vadgaard</b></a>
-        <p style="line-height: 1;">
-        PhD Student
-        <br>    
         Department of Informatics
         <br>
         Faculty of Mathematics and Natural Sciences
         <br>
         University of Oslo
-        <br>   
-        Ole-Johan Dahls Building
-        <br>        
-        Gaustadalleén 23B
-        <br>    
+        <br>
+        Gaustadalléen 23B
+        <br>
         0373 Oslo
-        <br>    
+        <br>
         Norway
         <br>
-        <a href="mailto:larsvad@ifi.uio.no">Email: larsvad@ifi.uio.no</a>
+        <a href="mailto:larstvei@ifi.uio.no">Email: larstvei@ifi.uio.no</a>
         </p>
         </body>
     </td>

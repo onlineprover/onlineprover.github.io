@@ -1,0 +1,42 @@
+.language-toggle {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.4em;
+  color: #7a8288;
+  font: inherit;
+  white-space: nowrap;
+}
+
+.masthead__language .language-toggle {
+  margin-left: 1rem;
+}
+
+.language-toggle a.language-toggle__option {
+  display: inline-block;
+  margin: 0;
+  padding: 0;
+  color: inherit;
+  font: inherit;
+  line-height: inherit;
+  text-decoration: none;
+}
+
+.language-toggle a.language-toggle__option.is-active {
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+  text-decoration-thickness: 1px;
+}
+
+.language-toggle__separator {
+  opacity: 0.5;
+}
+
+.language-toggle a.language-toggle__option:hover {
+  color: #494e52;
+}
+
+.language-toggle a.language-toggle__option:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}

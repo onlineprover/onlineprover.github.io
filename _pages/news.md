@@ -6,6 +6,10 @@ lang: en
 permalink: /news/
 ---
 
+### December 2026 – New version of OnlineProver released
+
+A new version of OnlineProver is now available at [onlineprover.kpi.fei.tuke.sk](https://onlineprover.kpi.fei.tuke.sk/). The updated application offers a modernized interface for interactively constructing and checking formal proofs, while retaining the paper-and-pencil approach to proof construction. The earlier prototype remains available at [onlineprover.com](http://onlineprover.com/).
+
 ### May 2025 – OnlineProver article published in the ThEdu24 proceedings
 
 Our article *[OnlineProver: Experience with a Visualisation Tool for Teaching Formal Proofs](https://cgi.cse.unsw.edu.au/~eptcs/paper.cgi?ThEdu24.4)* was published on May 25, 2025, in the proceedings of ThEdu24, *Electronic Proceedings in Theoretical Computer Science*, volume 419, pages 55–74. The paper presents OnlineProver and experience with its use in teaching formal proofs.

@@ -3,7 +3,9 @@ title: Tool
 permalink: /tool/
 ---
 
-OnlineProver is deployed at the [http://onlineprover.com/](http://onlineprover.com/).
+**Latest version (OnlineProver 2.0):** [Open OnlineProver](https://onlineprover.kpi.fei.tuke.sk/).
+
+The earlier prototype remains available at [onlineprover.com](http://onlineprover.com/).
 
 ## About
 **OnlineProver** is an interactive proof assistant, tailored for the educational setting. The main features are a user-friendly interface for editing and checking proofs, and a DSL for specifying deduction systems and exercises about them. The user interface provides feedback directly in the derivation, based on error messages

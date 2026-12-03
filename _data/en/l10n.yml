@@ -16,6 +16,8 @@ author:
   links:
     - label: "EEA and Norway Grants"
       url: "https://www.eeagrants.sk/en/"
+    - label: "OnlineProver 2.0"
+      url: "https://onlineprover.kpi.fei.tuke.sk/"
     - label: "onlineprover.com"
       url: "http://onlineprover.com/"
     - label: "GitHub"
@@ -31,6 +33,8 @@ footer:
   links:
     - label: "EEA and Norway Grants"
       url: "https://www.eeagrants.sk/en/"
+    - label: "OnlineProver 2.0"
+      url: "https://onlineprover.kpi.fei.tuke.sk/"
     - label: "onlineprover.com"
       url: "http://onlineprover.com/"
     - label: "GitHub"

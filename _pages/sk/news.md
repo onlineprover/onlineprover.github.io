@@ -6,6 +6,10 @@ lang: sk
 permalink: /news/
 ---
 
+### December 2026 – Zverejnenie novej verzie OnlineProveru
+
+Zverejnili sme novú verziu výučbového nástroja OnlineProver, ktorá je dostupná na adrese [onlineprover.kpi.fei.tuke.sk](https://onlineprover.kpi.fei.tuke.sk/). Nová verzia prináša modernizované používateľské rozhranie na interaktívne vytváranie a kontrolu formálnych dôkazov, pričom zachováva prístup založený na dokazovaní perom a papierom. Predchádzajúci prototyp zostáva dostupný na [onlineprover.com](http://onlineprover.com/).
+
 ### Máj 2025 – Publikovanie článku o OnlineProver v zborníku ThEdu24
 
 Náš článok *[OnlineProver: Experience with a Visualisation Tool for Teaching Formal Proofs](https://cgi.cse.unsw.edu.au/~eptcs/paper.cgi?ThEdu24.4)* bol publikovaný 25. mája 2025 v zborníku ThEdu24, *Electronic Proceedings in Theoretical Computer Science*, zväzok 419, strany 55–74. Článok predstavuje OnlineProver a skúsenosti s jeho využitím pri výučbe formálnych dôkazov.

@@ -16,6 +16,8 @@ author:
   links:
     - label: "Granty EHP a Nórska"
       url: "https://www.eeagrants.sk/en/"
+    - label: "OnlineProver 2.0"
+      url: "https://onlineprover.kpi.fei.tuke.sk/"
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
       url: "https://github.com/onlineprover/"
@@ -31,6 +33,8 @@ footer:
   links:
     - label: "Granty EHP a Nórska"
       url: "https://www.eeagrants.sk/"
+    - label: "OnlineProver 2.0"
+      url: "https://onlineprover.kpi.fei.tuke.sk/"
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
       url: "https://github.com/onlineprover/"
